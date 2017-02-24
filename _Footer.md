@@ -1,0 +1,1 @@
+[ChessGameRelease-20170224](https://github.com/liuqun/chessgame/releases/tag/alpha_test_20170224)
