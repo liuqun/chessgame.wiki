@@ -14,7 +14,7 @@ A prebuild package (win32 exe installer with Panda3D Runtime dlls inside) can be
 - Size： 37.7 MB
 - MD5校验和：`6f351251371f35f174a64848ab31f23b`
 
- ![Preview 20170303 update](https://dn-coding-net-production-pp.qbox.me/70a2c078-fba7-468b-b9dc-5ae5a8a837c8.png) 
+![20170303 Update](https://dn-coding-net-production-pp.qbox.me/70a2c078-fba7-468b-b9dc-5ae5a8a837c8.png)
 
 Note:
 This package is a stand-alone package. It does not require a pre-installed Panda3D SDK.
