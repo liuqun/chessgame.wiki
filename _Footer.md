@@ -1,1 +1,1 @@
-[ChessGameRelease-20170224](https://github.com/liuqun/chessgame/releases/tag/alpha_test_20170224)
+[Chess Game (Alpha) - Release Note](https://github.com/liuqun/chessgame/releases/tag/alpha_test_20170303)
