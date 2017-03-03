@@ -1,4 +1,4 @@
-![Preview](https://dn-coding-net-production-pp.qbox.me/32bae607-362f-42e4-b796-badb81dd8044.png)
+![Preview](https://dn-coding-net-production-pp.qbox.me/70a2c078-fba7-468b-b9dc-5ae5a8a837c8.png)
 # Welcome
 
 This project is an enhanced version of the original sample project 'Chessboard' in Panda3D's SDK package.
